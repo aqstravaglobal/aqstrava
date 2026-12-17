@@ -27,15 +27,15 @@
    1. DESIGN TOKENS — change brand colours here
    ========================================================= */
 :root{
-  --navy:#0C1B33;        /* Deep navy blue */
-  --navy-2:#132849;      /* Lighter navy for panels */
-  --gold:#C9A75E;        /* Metallic gold */
-  --gold-2:#E4CC8E;      /* Gold highlight */
-  --gold-3:#9C7C3C;      /* Gold shadow */
+  --navy:#081426;        /* Deep navy blue */
+  --navy-2:#10233F;      /* Lighter navy for panels */
+  --gold:#C6A15B;        /* Metallic gold */
+  --gold-2:#E7D29B;      /* Gold highlight */
+  --gold-3:#97742F;      /* Gold shadow */
   --white:#FFFFFF;
   --charcoal:#2A2D33;    /* Charcoal */
   --steel:#5C6470;       /* Secondary text */
-  --paper:#F3F5F8;       /* Cool light background */
+  --paper:#F7F8FA;       /* Cool light background */
   --line:#DCE1E8;
 
   /* Theme tokens used by light sections */
@@ -71,7 +71,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--sans);font-size:16px;line-height:1.62;font-weight:370;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
@@ -82,11 +82,11 @@ button,input,textarea{font:inherit;color:inherit}
 .skip:focus{top:12px}
 
 /* Type scale */
-h1,h2,h3,h4{font-family:var(--sans);color:var(--heading);line-height:1.08;font-weight:700;font-stretch:112%}
-h2{font-size:clamp(2rem,4.2vw,3.25rem);letter-spacing:-.015em;max-width:18ch}
+h1,h2,h3,h4{font-family:var(--sans);color:var(--heading);line-height:1.1;font-weight:650;font-stretch:108%}
+h2{font-size:clamp(1.9rem,3.9vw,3rem);letter-spacing:-.015em;max-width:18ch}
 h3{font-size:1.25rem;font-stretch:100%;font-weight:650;line-height:1.25}
 p{max-width:64ch}
-.lede{font-family:var(--serif);font-size:clamp(1.12rem,1.6vw,1.32rem);line-height:1.65;color:var(--muted)}
+.lede{font-family:var(--serif);font-size:clamp(1.05rem,1.45vw,1.22rem);line-height:1.62;color:var(--muted)}
 .section{padding:clamp(80px,11vw,140px) 0}
 .section--alt{background:var(--bg-alt)}
 .section-head{display:grid;gap:22px;margin-bottom:clamp(44px,6vw,72px)}
@@ -107,15 +107,15 @@ p{max-width:64ch}
    3. HEADER / NAVIGATION
    ========================================================= */
 .header{position:fixed;inset:0 0 auto;z-index:100;padding-top:env(safe-area-inset-top,0px);transition:background .3s var(--ease),box-shadow .3s var(--ease)}
-.header.is-solid{background:rgba(12,27,51,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(201,167,94,.25)}
+.header.is-solid{background:rgba(8,20,38,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(201,167,94,.25)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)}
-.logo svg{width:34px;height:34px;flex:none}
+.logo svg{width:42px;height:42px;flex:none}
 .logo-text{display:grid;line-height:1}
-.logo-name{font-weight:700;font-stretch:125%;font-size:1.15rem;letter-spacing:.22em}
-.logo-sub{font-size:.68rem;letter-spacing:.14em;color:var(--gold-2);margin-top:5px;font-weight:500}
+.logo-name{font-weight:760;font-stretch:118%;font-size:1.42rem;letter-spacing:.16em}
+.logo-sub{font-size:.8rem;letter-spacing:.18em;color:var(--gold-2);margin-top:6px;font-weight:550}
 .nav-links{display:flex;gap:30px;list-style:none;align-items:center}
-.nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.95rem;font-weight:500;padding:6px 0;position:relative}
+.nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.9rem;font-weight:480;padding:6px 0;position:relative}
 .nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .nav-links a:hover,.nav-links a.active{color:var(--white)}
 .nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
@@ -390,7 +390,7 @@ p{max-width:64ch}
 .footer a{text-decoration:none;transition:color .2s}
 .footer a:hover{color:var(--gold-2)}
 .footer-tag{font-family:var(--serif);font-style:italic;color:var(--gold-2);margin:16px 0 12px;font-size:1.08rem}
-.footer-bottom{margin-top:60px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.86rem}
+.ceo-qr{display:flex;flex-direction:column;align-items:center;gap:10px;margin:56px auto 0;text-align:center}.ceo-qr img{width:132px;height:132px;background:#fff;padding:10px;border:1px solid rgba(198,161,91,.55);border-radius:14px}.ceo-qr span{color:var(--gold-2);font-size:.82rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase}.ceo-qr small{color:rgba(255,255,255,.6);font-size:.8rem;letter-spacing:.04em}.footer-bottom{margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.86rem}
 @media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
 
@@ -834,7 +834,7 @@ p{max-width:64ch}
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">
+    <a class="ceo-qr" href="https://binodpujara.com" target="_blank" rel="noopener" aria-label="CEO Website: binodpujara.com"><img src="ceo-website-qr.svg" alt="QR code linking to https://binodpujara.com" width="132" height="132" loading="lazy"><span>CEO Website</span><small>binodpujara.com</small></a><div class="footer-bottom">
       <span>© <span id="year">2026</span> AQSTRAVA Engineering Group. All rights reserved.</span>
       <span id="reg-line" hidden></span>
     </div>
